@@ -1,0 +1,16 @@
+# Ignore everything by default
+*
+
+# Allow notebooks directory and its contents
+!notebooks/
+!notebooks/**
+
+# Allow root-level files we want tracked
+!.gitignore
+!requirements.txt
+
+# Always ignore these even if whitelisted
+__pycache__/
+*.pyc
+.DS_Store
+notebooks/__pycache__/

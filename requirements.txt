@@ -1,0 +1,23 @@
+# Core RAG
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-openai  # used for LM Studio (OpenAI-compatible API)
+langchain-huggingface
+#langchain-chroma==0.2.4
+
+
+
+python-dotenv
+pydantic
+
+# Frontend
+streamlit
+
+
+# Utilities
+
+pandas
+numpy
+tavily-python
